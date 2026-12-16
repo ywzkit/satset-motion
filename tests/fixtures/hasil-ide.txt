@@ -1,0 +1,34 @@
+{
+  "ideas": [
+    {
+      "title": "Ibu yang Menghanyutkan Bayinya",
+      "hook": "Seorang ibu melepas bayinya di sungai. Dan sungai itu yang mengembalikannya.",
+      "angle": "Seorang ibu di zaman Firaun terpaksa menaruh bayi lelakinya di keranjang dan menghanyutkannya di sungai demi menyelamatkannya dari prajurit. Twist: keranjang itu justru terbawa ke istana, diambil istri Firaun, dan sang ibu dipanggil untuk menyusui bayinya sendiri. Pesan: kadang melepas dengan percaya justru cara paling aman menjaga. Cerita dibuka dengan akhirnya dibocorkan: si bayi tumbuh dalam pelukan ibunya sendiri, lalu mundur ke malam keranjang itu dihanyutkan. Nada haru dan pelan. Tokoh dikenal dalam kisah Nabi Musa, diceritakan ulang secara hormat tanpa adegan wajah nabi.",
+      "visualStyle": "animasi cut-out kertas bertumpuk berlapis, cahaya fajar keemasan lembut di atas air, palet krem #F3E5C8, cokelat tanah #7A5230 dan biru sungai #3E6D8E, kamera rendah sejajar permukaan air dengan gerak mengikuti keranjang, keranjang anyaman kecil hanyut di sungai berhias alang-alang"
+    },
+    {
+      "title": "Laut di Depan, Tentara di Belakang",
+      "hook": "Di depan laut. Di belakang tentara. Tidak ada jalan lain.",
+      "angle": "Sebuah rombongan besar terjepit di tepi laut sementara pasukan mengejar dari belakang. Orang-orang mulai panik dan menangis, tapi Nabi Musa tetap tenang karena yakin Tuhan akan menunjukkan jalan. Ia memukulkan tongkatnya, laut terbelah menjadi jalan kering, dan semua menyeberang selamat. Pesan: saat semua pintu tertutup, jalan bisa terbuka dari arah yang tidak disangka. Dibuka langsung di momen paling genting, lalu diceritakan pelan seperti dongeng sebelum tidur, hangat dan menenangkan. Nabi digambarkan dari belakang saja, tanpa wajah.",
+      "visualStyle": "animasi tinta cat air bergerak lembut, cahaya senja oranye hangat dengan kilau di permukaan air, palet jingga #E8914A, biru tua #1F3F66 dan putih buih, kamera lebar dari belakang rombongan lalu zoom ke dinding air yang terbelah, siluet orang membawa buntalan kain di tepi laut"
+    },
+    {
+      "title": "Tongkat yang Cuma Kayu",
+      "hook": "Tongkatnya tidak pernah diukir, tidak pernah dihias. Kenapa justru itu yang dipilih?",
+      "angle": "Seorang penggembala tua memperhatikan satu hal janggal: tongkat Nabi Musa hanya kayu biasa, bengkok dan kasar, dipakai menggiring kambing dan menjatuhkan daun. Lalu kayu itu berubah jadi ular, membelah laut, dan memancarkan air dari batu. Pesan: yang bekerja bukan bendanya, tapi siapa yang memegang dan percaya. Dibuka dengan satu detail kecil yang terasa janggal, nada sunyi dan merenung. Nabi tidak ditampilkan wajahnya, hanya tangan dan tongkat dari kejauhan.",
+      "visualStyle": "gaya stop-motion tanah liat dengan tekstur sidik jari terlihat, cahaya siang gurun yang tipis dan sunyi, palet pasir #D9B77E, cokelat kayu #5A3A22 dan langit pucat #CFE0E8, kamera close-up makro pada tongkat lalu mundur perlahan ke padang gurun luas, tongkat kayu bengkok tersandar di batu"
+    },
+    {
+      "title": "Aku Ular Itu",
+      "hook": "Aku ular paling terkenal di Mesir. Tapi aslinya aku cuma kayu.",
+      "angle": "Diceritakan dari sudut pandang 'aku' si tongkat kayu yang lucu dan sombong karena mendadak jadi ular besar di depan para penyihir Firaun. Penyihir membuat tali jadi 'ular' tipuan, tapi 'aku' menelan semuanya dengan lahap. Twist: setelah itu 'aku' kembali jadi tongkat biasa dan langsung dipakai menggiring kambing lagi, jadi malu sendiri. Pesan: kehebatan itu pinjaman, jangan sombong. Nada jenaka dengan twist di akhir.",
+      "visualStyle": "animasi 2D kartun tebal bergaya komik dengan garis hitam tegas, cahaya panggung terang siang hari, palet hijau zaitun #6B8E23, kuning mentari #F2C230 dan merah bata #B5442C, kamera sudut miring dinamis dengan zoom cepat, tongkat berwajah ekspresif melawan tali-tali yang menggeliat di lantai istana"
+    },
+    {
+      "title": "Tawar-Menawar dengan Firaun",
+      "hook": "\"Lepaskan mereka.\" \"Tidak.\" \"Katak lagi?\" \"...Baik, dilepas.\"",
+      "angle": "Firaun berulang kali menolak membebaskan kaum Nabi Musa, lalu begitu bencana datang seperti katak memenuhi kamar, ia langsung minta tolong dan janji melepas. Begitu bencana hilang, ia mungkir lagi, berulang-ulang. Twist: akhirnya ia sadar dirinya sendiri yang paling capek karena terus ingkar janji. Pesan: janji yang dilanggar terus hanya melelahkan diri sendiri. Dibuka dengan dialog singkat yang menegangkan, lalu nada jenaka dengan twist di akhir.",
+      "visualStyle": "animasi flat vektor bergaya sitkom dengan ekspresi berlebihan, cahaya ruang istana kuning hangat, palet emas #D4A017, hijau katak #4CAF50 dan biru lapis #26418F, kamera statis dua tokoh berhadapan lalu potongan cepat reaksi, singgasana besar dikelilingi katak melompat dan seorang raja yang makin kusut"
+    }
+  ]
+}

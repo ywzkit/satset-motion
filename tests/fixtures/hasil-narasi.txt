@@ -1,0 +1,88 @@
+{
+  "title": "Laut di Depan, Tentara di Belakang",
+  "newStyle": {
+    "name": "Kaca Pasang",
+    "prompt": "Semua benda dilukis sebagai lapisan kaca patri tipis yang tembus cahaya, dengan sekat gelap tegas di antara tiap pecahan warna, jadi bentuknya bersih dan tegas, bukan garis tangan. Cahaya senja menembus kaca dari belakang sehingga tiap pecahan menyala dari dalam, ada kilau putih di tepi pecahan dan bayangan berwarna jatuh ke latar. Ombak dan dinding air dibuat dari pecahan biru tua bersusun, buih dari pecahan putih kecil yang berkilau. Palet utama jingga #E8914A, biru tua #1F3F66, dan putih buih #F7F3E8, dengan sekat gelap #14233A. Kamera selalu lebar dan sejajar dengan tanah, lalu mendorong masuk ke satu objek utama di tiap scene. Gerak cepat dan menghentak: pecahan kaca meluncur masuk dari tepi, saling mengunci lalu bergetar sesaat, dan di momen puncak pecahan menyebar seperti ledakan cahaya. Subtitle memakai font sans tebal sistem, warna putih buih dengan panel biru tua tembus pandang, kata muncul satu per satu dan kata kunci menyala jingga. Scene masuk dengan pecahan kaca yang menutup layar lalu terbuka, dan keluar dengan pecahan yang rontok ke bawah. Tokoh digambar faceless: kepala bulat polos tanpa mata, alis, hidung, mulut, tubuh berupa jubah kaca sederhana. Hindari coretan, krayon, sketsa tangan, garis bergoyang, arsiran, dan foto.",
+    "colors": ["#E8914A", "#1F3F66", "#F7F3E8"],
+    "pace": "energik"
+  },
+  "seo": {
+    "title": "kisah nabi musa membelah laut merah: saat tak ada jalan lain",
+    "description": "Kisah Nabi Musa membelah laut merah diceritakan singkat: rombongan terjepit di tepi laut, tentara mengejar dari belakang, dan jalan terbuka dari arah yang tidak disangka.\n\nDi video ini:\n? Detik-detik rombongan terjepit di tepi laut\n?? Kenapa Nabi Musa tetap tenang saat semua orang panik\n?? Tongkat dipukulkan, laut terbelah jadi jalan kering\n? Pelajaran saat semua pintu terasa tertutup\n\nKalau ceritanya menyentuh, bagikan ke orang yang lagi merasa buntu dan ikuti untuk kisah nabi berikutnya.",
+    "short": "Di depan laut, di belakang tentara. Lalu satu pukulan tongkat mengubah segalanya. ??",
+    "tags": ["kisah nabi musa", "nabi musa membelah laut", "laut merah terbelah", "mukjizat nabi musa", "kisah nabi musa dan firaun", "cerita nabi musa singkat", "kisah nabi untuk anak", "tongkat nabi musa", "cerita islami pendek", "kisah para nabi", "nabi musa dikejar firaun", "pelajaran dari kisah nabi musa"],
+    "hashtags": ["#kisahnabimusa", "#mukjizatnabimusa", "#lautmerah", "#kisahparanabi", "#ceritaislami"]
+  },
+  "hook": { "atas": "DI DEPAN LAUT,", "besar": "DI BELAKANG TENTARA", "bawah": "tapi satu orang tetap tenang.", "scene": 3 },
+  "background": {
+    "paper": { "top": "#FBE3C0", "bottom": "#F2B36E", "pattern": "sunset" },
+    "dusk": { "top": "#E8914A", "bottom": "#3A4F7A", "pattern": "shore" },
+    "night": { "top": "#14233A", "bottom": "#1F3F66", "pattern": "stars" }
+  },
+  "scenes": [
+    {
+      "text": "Di depan ada laut. Di belakang ada tentara yang makin dekat. Tidak ada jalan lain.",
+      "visual": "Kaca patri senja: garis pantai jingga di bawah, ombak pecahan biru tua bergulung di depan. Dari kanan, deretan perisai dan tombak kaca gelap meluncur masuk dan makin besar. Di tengah, buntalan kain berbentuk karung kaca berguncang. Pecahan putih buih memercik di tepi ombak.",
+      "theme": "dusk",
+      "duration": 7,
+      "emphasis": "tentara",
+      "camera": "crash"
+    },
+    {
+      "text": "Ceritanya begini. Ribuan orang berjalan semalaman, membawa anak dan barang seadanya, karena mau lepas dari Firaun.",
+      "visual": "Kaca patri malam: bulan bundar putih pecah di langit biru tua. Rangkaian jejak kaki kaca muncul satu per satu menyusuri pasir ke arah kiri. Karung dan buntalan kain kecil bergeser berurutan di sepanjang jejak, lalu sebuah gerobak kayu bersama roda bulat meluncur masuk dari kanan.",
+      "theme": "night",
+      "duration": 7.5,
+      "emphasis": "semalaman",
+      "camera": "pan-right"
+    },
+    {
+      "text": "Begitu sampai di tepi laut, mereka lihat debu naik di belakang. Pasukan Firaun mengejar.",
+      "visual": "Tepi laut dari belakang rombongan: gundukan buntalan kain dan gerobak kayu di pasir jingga, ombak biru tua di depan. Di kejauhan awan debu pecahan cokelat naik, lalu deretan tombak kaca muncul di dalamnya dan berkilat merah jingga.",
+      "theme": "dusk",
+      "duration": 7.5,
+      "emphasis": "debu",
+      "camera": "push"
+    },
+    {
+      "text": "Semua orang panik. Ada yang menangis, ada yang bilang, \"Kita pasti ketangkap.\" Tapi Nabi Musa tetap tenang.",
+      "visual": "Buntalan kain dan keranjang berhamburan, bergetar keras di pasir. Satu jubah kaca tinggi tanpa wajah berdiri tegak di tepi air, dilihat dari belakang, tongkat kayu di tangan. Cahaya senja jingga menyorot jubahnya saat semua benda lain bergoyang dan bergeser menjauh.",
+      "theme": "night",
+      "duration": 8,
+      "emphasis": "tenang",
+      "camera": "shake"
+    },
+    {
+      "text": "Ia bilang, \"Tuhanku bersamaku. Dia pasti kasih jalan.\" Padahal jalannya belum kelihatan sama sekali.",
+      "visual": "Close-up tongkat kayu bengkok yang dipegang dari belakang, pecahan kaca cokelat bertekstur. Di depannya laut biru tua datar sampai ujung langit, tanpa jalan. Sebuah cahaya putih kecil menyala di ujung tongkat dan perlahan membesar.",
+      "theme": "paper",
+      "duration": 7.5,
+      "emphasis": "belum",
+      "camera": "handheld"
+    },
+    {
+      "text": "Lalu tongkat itu dipukulkan ke laut. Air langsung bergemuruh, naik, dan terbelah jadi dua dinding tinggi.",
+      "visual": "Tongkat kaca turun dan menghantam permukaan air, pecahan putih buih meledak ke segala arah. Laut retak dari tengah, dua dinding pecahan biru tua naik menjulang ke kiri dan kanan sampai memenuhi layar, kilau jingga memantul di tiap sisi.",
+      "theme": "night",
+      "duration": 8,
+      "emphasis": "terbelah",
+      "camera": "tilt-up"
+    },
+    {
+      "text": "Di antara dua dinding itu, tanah jadi kering. Rombongan lari menyeberang, sambil menggendong anak dan menarik gerobak.",
+      "visual": "Lorong pasir kering berwarna jingga di antara dua dinding biru tua. Gerobak kayu bergulir maju di tengah lorong, diikuti buntalan kain dan keranjang yang bergerak berderet. Jejak kaki kaca muncul cepat satu per satu di pasir, ikan kaca perak berkilat di dalam dinding air.",
+      "theme": "dusk",
+      "duration": 7.5,
+      "emphasis": "kering",
+      "camera": "pan-right"
+    },
+    {
+      "text": "Semua sampai ke seberang dengan selamat. Jadi kalau pintu terasa tertutup semua, tunggu dulu. Jalannya bisa muncul dari arah yang tidak kamu sangka.",
+      "visual": "Pantai seberang dari ketinggian: cahaya senja jingga menyapu pasir, tiap buntalan dan gerobak berhenti rapi di tepi. Di belakang, dua dinding air pelan runtuh jadi ombak biru tua dan buih putih. Sebuah pintu kaca besar yang tertutup di tengah layar pecah jadi kepingan terang dan terbuka lebar ke langit jingga.",
+      "theme": "paper",
+      "duration": 8,
+      "emphasis": "arah",
+      "camera": "pull"
+    }
+  ]
+}
